@@ -56,9 +56,11 @@ Every device follows the same rigorous 4-phase process:
 
 ---
 
-New design: [Median Gap](median-gap/) — a four-contact workbench exposing unobserved coordinate-wise majority configurations, distinct supporting triples and concrete parent explanations. Target build, exhaustive retained-set tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
+New design: [Replay Basis](replay-basis/) — a four-contact fixture selecting the smallest observed-setting replay checklist that preserves observed pairwise coverage, with essential-setting and pair-cell witnesses. Target build, exhaustive retained-set tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
 
-Previous design: [Bypass Map](bypass-map/) — a four-contact configuration-bottleneck workbench exposing separated survivor pairs and candidate bypass routes. Author: jayis1. Earlier designs: [Symmetry Orbit](symmetry-orbit/), [Projection Depth](projection-depth/), [Code Margin](code-margin/) and [Step Islands](step-islands/).
+Previous design: [Median Gap](median-gap/) — a four-contact workbench exposing unobserved coordinate-wise majority configurations, distinct supporting triples and concrete parent explanations. Author: jayis1.
+
+Earlier design: [Bypass Map](bypass-map/) — a four-contact configuration-bottleneck workbench exposing separated survivor pairs and candidate bypass routes. Author: jayis1. Earlier designs: [Symmetry Orbit](symmetry-orbit/), [Projection Depth](projection-depth/), [Code Margin](code-margin/) and [Step Islands](step-islands/).
 
 ## EAG-7000 — Edge AI Gateway
 
