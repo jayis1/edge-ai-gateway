@@ -56,9 +56,9 @@ Every device follows the same rigorous 4-phase process:
 
 ---
 
-New design: [Symmetry Orbit](symmetry-orbit/) — a four-contact label-exchange workbench exposing empirical set symmetries and missing counterpart witnesses. Target build, exhaustive mathematical tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
+New design: [Bypass Map](bypass-map/) — a four-contact configuration-bottleneck workbench exposing separated survivor pairs and candidate bypasses after hypothetical vertex removal. Target build, exhaustive graph tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
 
-Previous design: [Projection Depth](projection-depth/) — a four-contact local-pattern sufficiency notebook exposing higher-order gaps in observed mechanical configurations. Author: jayis1. Earlier designs: [Code Margin](code-margin/) and [Step Islands](step-islands/).
+Previous design: [Symmetry Orbit](symmetry-orbit/) — a four-contact label-exchange workbench exposing empirical set symmetries and missing counterpart witnesses. Author: jayis1. Earlier designs: [Projection Depth](projection-depth/), [Code Margin](code-margin/) and [Step Islands](step-islands/).
 
 ## EAG-7000 — Edge AI Gateway
 
