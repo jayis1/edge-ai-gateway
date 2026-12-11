@@ -56,7 +56,9 @@ Every device follows the same rigorous 4-phase process:
 
 ---
 
-New design: [Xor Envelope](xor-envelope/) — a four-contact parity-constraint workbench separating model-excluded words from admitted-but-unobserved configurations, with explicit odd-XOR witnesses. Target build, exhaustive retained-set tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
+New design: [Probe Partition](probe-partition/) — a four-contact adaptive inspection checklist workbench comparing minimum worst-case question depth with minimum fixed contact lists. Target build, exhaustive catalogue tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
+
+Earlier design: [Xor Envelope](xor-envelope/) — a four-contact parity-constraint workbench separating model-excluded words from admitted-but-unobserved configurations, with explicit odd-XOR witnesses. Target build, exhaustive retained-set tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
 
 Earlier design: [Replay Basis](replay-basis/) — a four-contact fixture selecting the smallest observed-setting replay checklist that preserves observed pairwise coverage, with essential-setting and pair-cell witnesses. Target build, exhaustive retained-set tests, desktop tests and electrical CAD checks passed; physical validation is pending. Author: jayis1.
 
